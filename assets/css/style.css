@@ -1,0 +1,9 @@
+div h2 i {
+    color: blue;
+}
+h1 >b {
+    font-size: 40px;
+    background-color: aqua;
+    padding: 10px;
+    margin-left: 50px;
+}
